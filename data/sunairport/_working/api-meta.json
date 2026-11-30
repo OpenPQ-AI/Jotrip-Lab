@@ -1,7 +1,7 @@
 {
-  "collected_at_vn": "2026-11-30T07:01:42+07:00",
+  "collected_at_vn": "2026-11-30T14:53:39+07:00",
   "arrival": {
-    "url": "https://sunairport.com/phuquoc/cms/api/flights?type=A&date=2026-11-30&limit=100&_t=1795996902538",
+    "url": "https://sunairport.com/phuquoc/cms/api/flights?type=A&date=2026-11-30&limit=100&_t=1796025219342",
     "rows": 83,
     "headers": {
       "cache_control": "max-age=30, public",
@@ -12,8 +12,8 @@
     }
   },
   "departure": {
-    "url": "https://sunairport.com/phuquoc/cms/api/flights?type=D&date=2026-11-30&limit=100&_t=1795996902581",
-    "rows": 83,
+    "url": "https://sunairport.com/phuquoc/cms/api/flights?type=D&date=2026-11-30&limit=100&_t=1796025219469",
+    "rows": 84,
     "headers": {
       "cache_control": "max-age=30, public",
       "content_type": "application/json",
