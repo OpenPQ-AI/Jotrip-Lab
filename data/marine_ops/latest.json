@@ -8,11 +8,38 @@
       "state": "FIELD_REQUIRED"
     },
     "fast_boat": {
-      "confidence_cap": 59,
-      "evidence": [],
-      "evidence_count": 0,
-      "source_tiers": [],
-      "state": "UNKNOWN"
+      "confidence_cap": 100,
+      "evidence": [
+        {
+          "call_sign": "XVRH",
+          "category": "fast_boat",
+          "departure_port": "CANG BAI VONG KGIANG",
+          "evidence_class": "DIRECT",
+          "imo": "9622277",
+          "issued_at_text": "02/12/2026 13:15",
+          "permit_number": "9657.2026/KGG.PQ",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "SUPERDONG III"
+        },
+        {
+          "call_sign": "3WML9",
+          "category": "fast_boat",
+          "departure_port": "CANG BAI VONG KGIANG",
+          "evidence_class": "DIRECT",
+          "imo": "9784946",
+          "issued_at_text": "02/12/2026 13:14",
+          "permit_number": "9655.2026/KGG.PQ",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "SUPERDONG VII"
+        }
+      ],
+      "evidence_count": 2,
+      "source_tiers": [
+        "PERMIT_PORT"
+      ],
+      "state": "DIRECT_CONFIRMED"
     },
     "ferry": {
       "confidence_cap": 100,
@@ -79,14 +106,6 @@
           "source": "THANH_THOI_OPERATOR",
           "source_tier": "OPERATOR",
           "status": "Đã xuất bến",
-          "vessel_name": "Thriving 4"
-        },
-        {
-          "category": "ferry",
-          "evidence_class": "DIRECT",
-          "source": "THANH_THOI_OPERATOR",
-          "source_tier": "OPERATOR",
-          "status": "Đã xuất bến",
           "vessel_name": "Thriving 7"
         },
         {
@@ -98,14 +117,14 @@
           "vessel_name": "Thriving 8"
         }
       ],
-      "evidence_count": 10,
+      "evidence_count": 9,
       "source_tiers": [
         "OPERATOR"
       ],
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-01T21:12:32.083469+07:00",
+  "collected_at_vn": "2026-12-02T13:39:28.151814+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
@@ -116,5 +135,5 @@
     "permit_or_departure_slip_is_direct": true
   },
   "schema_version": "marine-ops-1.0",
-  "source_date": "01/12/2026"
+  "source_date": "02/12/2026"
 }
