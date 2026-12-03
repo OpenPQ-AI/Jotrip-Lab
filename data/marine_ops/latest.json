@@ -79,14 +79,6 @@
           "source": "THANH_THOI_OPERATOR",
           "source_tier": "OPERATOR",
           "status": "Đã xuất bến",
-          "vessel_name": "Thriving 4"
-        },
-        {
-          "category": "ferry",
-          "evidence_class": "DIRECT",
-          "source": "THANH_THOI_OPERATOR",
-          "source_tier": "OPERATOR",
-          "status": "Đã xuất bến",
           "vessel_name": "Thriving 7"
         },
         {
@@ -98,14 +90,14 @@
           "vessel_name": "Thriving 8"
         }
       ],
-      "evidence_count": 10,
+      "evidence_count": 9,
       "source_tiers": [
         "OPERATOR"
       ],
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-03T18:04:32.931500+07:00",
+  "collected_at_vn": "2026-12-04T03:48:50.987992+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
@@ -116,5 +108,5 @@
     "permit_or_departure_slip_is_direct": true
   },
   "schema_version": "marine-ops-1.0",
-  "source_date": "03/12/2026"
+  "source_date": "04/12/2026"
 }
