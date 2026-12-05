@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-04",
-  "collected_at_vn": "2026-12-05T10:50:47+07:00",
+  "collected_at_vn": "2026-12-05T19:41:30+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -5313,7 +5313,7 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduledTime": "2000",
       "estimatedTime": "2000",
-      "actualTime": "2000",
+      "actualTime": "2017",
       "boardingStart": "1928",
       "boardingFinish": "1949",
       "codeShare": null,
@@ -5323,7 +5323,7 @@
       "belt": "",
       "gate": "14",
       "remarks": null,
-      "synced_at": "2026-12-04 14:38:34",
+      "synced_at": "2026-12-05 05:44:52",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
