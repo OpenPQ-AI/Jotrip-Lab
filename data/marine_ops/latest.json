@@ -8,15 +8,54 @@
       "state": "FIELD_REQUIRED"
     },
     "fast_boat": {
-      "confidence_cap": 59,
-      "evidence": [],
-      "evidence_count": 0,
-      "source_tiers": [],
-      "state": "UNKNOWN"
+      "confidence_cap": 100,
+      "evidence": [
+        {
+          "call_sign": "3WML9",
+          "category": "fast_boat",
+          "departure_port": "CANG BAI VONG KGIANG",
+          "evidence_class": "DIRECT",
+          "imo": "9784946",
+          "issued_at_text": "05/12/2026 09:42",
+          "permit_number": "9710.2026/KGG.PQ",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "SUPERDONG VII"
+        },
+        {
+          "call_sign": "XVIO2",
+          "category": "fast_boat",
+          "departure_port": "CANG BAI VONG KGIANG",
+          "evidence_class": "DIRECT",
+          "imo": "9945813",
+          "issued_at_text": "05/12/2026 09:38",
+          "permit_number": "9709.2026/KGG.PQ",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "PHU QUOC EXPRESS 27"
+        }
+      ],
+      "evidence_count": 2,
+      "source_tiers": [
+        "PERMIT_PORT"
+      ],
+      "state": "DIRECT_CONFIRMED"
     },
     "ferry": {
       "confidence_cap": 100,
       "evidence": [
+        {
+          "call_sign": "3WPA9",
+          "category": "ferry",
+          "departure_port": "CANG QUOC CHANH KG",
+          "evidence_class": "DIRECT",
+          "imo": "9795361",
+          "issued_at_text": "05/12/2026 09:34",
+          "permit_number": "9708.2026/KGG.PQ",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "THRIVING 3"
+        },
         {
           "category": "ferry",
           "evidence_class": "DIRECT",
@@ -90,14 +129,15 @@
           "vessel_name": "Thriving 8"
         }
       ],
-      "evidence_count": 9,
+      "evidence_count": 10,
       "source_tiers": [
-        "OPERATOR"
+        "OPERATOR",
+        "PERMIT_PORT"
       ],
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-05T00:47:31.881142+07:00",
+  "collected_at_vn": "2026-12-05T09:43:46.798471+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
