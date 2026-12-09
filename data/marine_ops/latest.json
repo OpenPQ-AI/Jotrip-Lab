@@ -18,6 +18,18 @@
       "confidence_cap": 100,
       "evidence": [
         {
+          "call_sign": "XVKQ7",
+          "category": "ferry",
+          "departure_port": "CANG QUOC CHANH KG",
+          "evidence_class": "DIRECT",
+          "imo": "XVKQ7",
+          "issued_at_text": "09/12/2026 10:39",
+          "permit_number": "9792.2026/KGG.PQ",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "THRIVING 20"
+        },
+        {
           "category": "ferry",
           "evidence_class": "DIRECT",
           "source": "THANH_THOI_OPERATOR",
@@ -90,14 +102,15 @@
           "vessel_name": "Thriving 8"
         }
       ],
-      "evidence_count": 9,
+      "evidence_count": 10,
       "source_tiers": [
-        "OPERATOR"
+        "OPERATOR",
+        "PERMIT_PORT"
       ],
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-09T04:12:53.431335+07:00",
+  "collected_at_vn": "2026-12-09T12:15:20.529826+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
