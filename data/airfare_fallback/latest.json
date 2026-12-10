@@ -6,13 +6,13 @@
   "observations": [
     {
       "airline": "Vietnam Airlines",
-      "amount": 923181,
+      "amount": 955181,
       "currency": "VND",
       "evidence_class": "DIRECT",
       "fixed_basket_compatible": false,
       "market": "Vietnam",
       "observation_type": "PUBLIC_PAGE_FLOOR",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way economy cached fare page",
       "route": "SGN-PQC",
       "source_id": "VNA_SGN_PQC_PUBLIC_FARE"
@@ -25,20 +25,33 @@
       "fixed_basket_compatible": false,
       "market": "Vietnam",
       "observation_type": "PUBLIC_PAGE_FLOOR",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way economy cached fare page",
       "route": "HAN-PQC",
       "source_id": "VNA_HAN_PQC_PUBLIC_FARE"
     },
     {
       "airline": "AirAsia / marketplace",
-      "amount": 259,
+      "amount": 277,
       "currency": "MYR",
       "evidence_class": "PROXY",
       "fixed_basket_compatible": false,
       "market": "SEA",
       "observation_type": "PUBLIC_DEAL_FARE",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
+      "product_scope": "public one-way/deal fare page",
+      "route": "KUL-PQC",
+      "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
+    },
+    {
+      "airline": "AirAsia / marketplace",
+      "amount": 320,
+      "currency": "MYR",
+      "evidence_class": "PROXY",
+      "fixed_basket_compatible": false,
+      "market": "SEA",
+      "observation_type": "PUBLIC_DEAL_FARE",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way/deal fare page",
       "route": "KUL-PQC",
       "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
@@ -51,20 +64,7 @@
       "fixed_basket_compatible": false,
       "market": "SEA",
       "observation_type": "PUBLIC_DEAL_FARE",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
-      "product_scope": "public one-way/deal fare page",
-      "route": "KUL-PQC",
-      "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
-    },
-    {
-      "airline": "AirAsia / marketplace",
-      "amount": 364,
-      "currency": "MYR",
-      "evidence_class": "PROXY",
-      "fixed_basket_compatible": false,
-      "market": "SEA",
-      "observation_type": "PUBLIC_DEAL_FARE",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way/deal fare page",
       "route": "KUL-PQC",
       "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
@@ -77,7 +77,7 @@
       "fixed_basket_compatible": false,
       "market": "SEA",
       "observation_type": "PUBLIC_DEAL_FARE",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way/deal fare page",
       "route": "KUL-PQC",
       "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
@@ -90,7 +90,7 @@
       "fixed_basket_compatible": false,
       "market": "SEA",
       "observation_type": "PUBLIC_DEAL_FARE",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way/deal fare page",
       "route": "KUL-PQC",
       "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
@@ -103,13 +103,13 @@
       "fixed_basket_compatible": false,
       "market": "SEA",
       "observation_type": "PUBLIC_DEAL_FARE",
-      "observed_at": "2026-12-10T07:57:47.517908+07:00",
+      "observed_at": "2026-12-10T17:26:36.837069+07:00",
       "product_scope": "public one-way/deal fare page",
       "route": "KUL-PQC",
       "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE"
     }
   ],
-  "observed_at_vn": "2026-12-10T07:57:47.517908+07:00",
+  "observed_at_vn": "2026-12-10T17:26:36.837069+07:00",
   "schema_version": "airfare-public-fallback-1.1",
   "source_coverage": 0.75,
   "sources": [
@@ -123,7 +123,7 @@
       "route": "SGN-PQC",
       "source_id": "VNA_SGN_PQC_PUBLIC_FARE",
       "state": "OK",
-      "text_length": 10837,
+      "text_length": 10845,
       "url": "https://www.vietnamairlines.com/en-vn/flights-from-ho-chi-minh-city-to-phu-quoc"
     },
     {
@@ -136,7 +136,7 @@
       "route": "HAN-PQC",
       "source_id": "VNA_HAN_PQC_PUBLIC_FARE",
       "state": "OK",
-      "text_length": 8914,
+      "text_length": 8918,
       "url": "https://www.vietnamairlines.com/en-vn/flights-from-hanoi-to-phu-quoc"
     },
     {
@@ -159,7 +159,7 @@
       "route": "KUL-PQC",
       "source_id": "AIRASIA_MOVE_KUL_PQC_PUBLIC_FARE",
       "state": "OK",
-      "text_length": 12202,
+      "text_length": 12244,
       "url": "https://www.airasia.com/flights/from-kuala-lumpur-kul-to-phu-quoc-pqc/"
     }
   ]
