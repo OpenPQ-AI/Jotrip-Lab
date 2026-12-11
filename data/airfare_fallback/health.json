@@ -2,7 +2,7 @@
   "collector_completed": true,
   "commit_succeeded": true,
   "eligible_for_airfare_pressure": false,
-  "last_successful_run": "2026-12-10T17:26:36.837069+07:00",
+  "last_successful_run": "2026-12-11T10:37:53.932142+07:00",
   "module": "Airfare Public Fallback",
   "normalization_passed": true,
   "parser_passed": true,
