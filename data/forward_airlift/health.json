@@ -3,7 +3,7 @@
   "commit_succeeded": true,
   "direct_market_coverage": 0.1667,
   "direct_source_count": 2,
-  "last_successful_run": "2026-12-12T18:48:03.839718+07:00",
+  "last_successful_run": "2026-12-13T08:58:15.588146+07:00",
   "market_coverage": 0.3333,
   "module": "Forward Airlift",
   "normalization_passed": true,
