@@ -105,7 +105,7 @@
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-15T22:11:56.344887+07:00",
+  "collected_at_vn": "2026-12-16T01:15:39.215765+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
@@ -116,5 +116,5 @@
     "permit_or_departure_slip_is_direct": true
   },
   "schema_version": "marine-ops-1.0",
-  "source_date": "15/12/2026"
+  "source_date": "16/12/2026"
 }
