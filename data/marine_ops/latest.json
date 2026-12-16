@@ -18,90 +18,6 @@
       "confidence_cap": 100,
       "evidence": [
         {
-          "call_sign": "3WAR7",
-          "category": "ferry",
-          "departure_port": "CANG THACH THOI KG",
-          "evidence_class": "DIRECT",
-          "imo": "9840403",
-          "issued_at_text": "16/12/2026 17:53",
-          "permit_number": "6426.2026/KGG.HT",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 7"
-        },
-        {
-          "call_sign": "XVCS7",
-          "category": "ferry",
-          "departure_port": "CANG BINH AN KGIANG",
-          "evidence_class": "DIRECT",
-          "imo": "9850484",
-          "issued_at_text": "16/12/2026 17:51",
-          "permit_number": "6425.2026/KGG.HT",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "BINH AN HA TIEN 03"
-        },
-        {
-          "call_sign": "XVKQ7",
-          "category": "ferry",
-          "departure_port": "CANG QUOC CHANH KG",
-          "evidence_class": "DIRECT",
-          "imo": "XVKQ7",
-          "issued_at_text": "16/12/2026 17:47",
-          "permit_number": "9935.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 20"
-        },
-        {
-          "call_sign": "3WXC9",
-          "category": "ferry",
-          "departure_port": "CANG QUOC CHANH KG",
-          "evidence_class": "DIRECT",
-          "imo": "9804722",
-          "issued_at_text": "16/12/2026 17:29",
-          "permit_number": "9934.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 4"
-        },
-        {
-          "call_sign": "3WHL7",
-          "category": "ferry",
-          "departure_port": "CANG HOA BINH KGIANG",
-          "evidence_class": "DIRECT",
-          "imo": "9819973",
-          "issued_at_text": "16/12/2026 17:07",
-          "permit_number": "9933.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "BINH AN HA TIEN 02"
-        },
-        {
-          "call_sign": "XVCN4",
-          "category": "ferry",
-          "departure_port": "CANG QUOC CHANH KG",
-          "evidence_class": "DIRECT",
-          "imo": "1028724",
-          "issued_at_text": "16/12/2026 16:52",
-          "permit_number": "9932.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 17"
-        },
-        {
-          "call_sign": "XVKS3",
-          "category": "ferry",
-          "departure_port": "CANG QUOC CHANH KG",
-          "evidence_class": "DIRECT",
-          "imo": "9908877",
-          "issued_at_text": "16/12/2026 16:51",
-          "permit_number": "9931.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 8"
-        },
-        {
           "category": "ferry",
           "evidence_class": "DIRECT",
           "source": "THANH_THOI_OPERATOR",
@@ -116,14 +32,6 @@
           "source_tier": "OPERATOR",
           "status": "Đã xuất bến",
           "vessel_name": "THRIVING 20"
-        },
-        {
-          "category": "ferry",
-          "evidence_class": "DIRECT",
-          "source": "THANH_THOI_OPERATOR",
-          "source_tier": "OPERATOR",
-          "status": "Đã xuất bến",
-          "vessel_name": "Thriving 16"
         },
         {
           "category": "ferry",
@@ -182,15 +90,14 @@
           "vessel_name": "Thriving 8"
         }
       ],
-      "evidence_count": 17,
+      "evidence_count": 9,
       "source_tiers": [
-        "OPERATOR",
-        "PERMIT_PORT"
+        "OPERATOR"
       ],
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-16T17:58:05.300663+07:00",
+  "collected_at_vn": "2026-12-17T02:21:04.365759+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
@@ -201,5 +108,5 @@
     "permit_or_departure_slip_is_direct": true
   },
   "schema_version": "marine-ops-1.0",
-  "source_date": "16/12/2026"
+  "source_date": "17/12/2026"
 }
