@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-16",
-  "collected_at_vn": "2026-12-17T17:10:33+07:00",
+  "collected_at_vn": "2026-12-17T23:30:24+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -2937,13 +2937,13 @@
       "boardingStart": "0000",
       "boardingFinish": "0012",
       "codeShare": null,
-      "parkingBay": "12",
+      "parkingBay": "7",
       "terminal": "",
       "ckRow": "15-17",
       "belt": "",
       "gate": "10",
       "remarks": "TRE 25P ATC",
-      "synced_at": "2026-12-15 18:13:30",
+      "synced_at": "2026-12-17 15:36:07",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
