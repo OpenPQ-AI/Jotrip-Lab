@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-18",
-  "collected_at_vn": "2026-12-19T15:29:40+07:00",
+  "collected_at_vn": "2026-12-19T21:29:07+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -5663,7 +5663,7 @@
       "aircraft": "Boeing B737-700",
       "scheduledTime": "2210",
       "estimatedTime": "2240",
-      "actualTime": "2243",
+      "actualTime": "2300",
       "boardingStart": "2221",
       "boardingFinish": "2236",
       "codeShare": null,
@@ -5673,7 +5673,7 @@
       "belt": "",
       "gate": "9",
       "remarks": "TRE 33P RA",
-      "synced_at": "2026-12-18 16:46:31",
+      "synced_at": "2026-12-19 10:30:28",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
