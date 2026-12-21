@@ -3,7 +3,7 @@
   "parser_version": "sunairport-api-v3.0",
   "normalization_version": "jotrip-airport-v3.0",
   "report_state": "REPORT_READY",
-  "collected_at_vn": "2026-12-21T05:45:07+07:00",
+  "collected_at_vn": "2026-12-21T08:35:07+07:00",
   "source_date": "2026-12-21",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
@@ -12,25 +12,25 @@
     "acquisition": "Direct official JSON API via JoTrip AutoSync",
     "paid_services_used": false
   },
-  "page_last_updated": "Official API fetched 05:45",
+  "page_last_updated": "Official API fetched 08:35",
   "counts": {
-    "arrivals": 84,
-    "departures": 85,
-    "total": 169
+    "arrivals": 83,
+    "departures": 84,
+    "total": 167
   },
   "summary": {
     "arrivals_market": {
-      "domestic": 41,
+      "domestic": 40,
       "international": 43,
       "unknown": 0
     },
     "departures_market": {
       "domestic": 42,
-      "international": 43,
+      "international": 42,
       "unknown": 0
     },
     "arrivals_by_station": {
-      "HO CHI MINH": 19,
+      "HO CHI MINH": 18,
       "HA NOI": 14,
       "INCHEON": 9,
       "ALMATY": 4,
@@ -68,11 +68,11 @@
       "SINGAPORE": 3,
       "ALMATY": 2,
       "ASTANA": 2,
-      "BUSAN": 2,
       "HAI PHONG": 2,
       "SHEREMETYEVO": 2,
       "TAIPEI": 2,
       "AHMEDABAD": 1,
+      "BUSAN": 1,
       "CAM RANH": 1,
       "CAN THO": 1,
       "DELHI": 1,
@@ -85,29 +85,31 @@
       "PRAGUE": 1
     },
     "arrivals_by_status": {
-      "ĐÚNG GIỜ": 78,
-      "TRỄ": 4,
-      "ĐÃ HẠ CÁNH": 2
+      "ĐÚNG GIỜ": 69,
+      "ĐÃ HẠ CÁNH": 9,
+      "TRỄ": 5
     },
     "departures_by_status": {
-      "LÀM THỦ TỤC LÚC": 76,
-      "ĐÃ CẤT CÁNH": 7,
-      "CHUYẾN BAY FERRY": 1,
+      "LÀM THỦ TỤC LÚC": 61,
+      "ĐANG LÀM THỦ TỤC": 11,
+      "ĐÃ CẤT CÁNH": 8,
+      "HÀNH KHÁCH ĐANG LÊN TÀU BAY": 2,
+      "CHỜ LÊN TÀU BAY": 1,
       "QUẦY THỦ TỤC ĐÃ ĐÓNG": 1
     },
     "arrivals_by_time_bank": {
       "09:00-11:59": 25,
       "15:00-17:59": 18,
       "12:00-14:59": 16,
-      "21:00-23:59": 8,
       "06:00-08:59": 7,
       "18:00-20:59": 7,
+      "21:00-23:59": 7,
       "00:00-05:59": 3
     },
     "departures_by_time_bank": {
       "12:00-14:59": 21,
-      "15:00-17:59": 19,
       "09:00-11:59": 18,
+      "15:00-17:59": 18,
       "18:00-20:59": 11,
       "21:00-23:59": 7,
       "06:00-08:59": 5,
@@ -211,10 +213,10 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "05:45",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "05:20",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -25,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -223,15 +225,15 @@
       "parking_bay": "6",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 00:41:45",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "05:45"
       ],
-      "context": "9G455 • SUN PHUQUOC AIRWAYS | INCHEON | 05:45 | ĐÚNG GIỜ"
+      "context": "9G455 • SUN PHUQUOC AIRWAYS | INCHEON | 05:45 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 90745035,
@@ -248,27 +250,27 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "07:15",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "06:45",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -30,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": null,
       "belt": "7",
-      "parking_bay": "5",
+      "parking_bay": "8",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 00:42:32",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "07:15"
       ],
-      "context": "9G314 • SUN PHUQUOC AIRWAYS | AHMEDABAD | 07:15 | ĐÚNG GIỜ"
+      "context": "9G314 • SUN PHUQUOC AIRWAYS | AHMEDABAD | 07:15 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 90745000,
@@ -285,10 +287,10 @@
       "aircraft": "Airbus A320(ALL)",
       "scheduled_time": "07:40",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "07:24",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -16,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -297,15 +299,15 @@
       "parking_bay": "10",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 00:42:32",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "07:40"
       ],
-      "context": "9G1203 • SUN PHUQUOC AIRWAYS | HA NOI | 07:40 | ĐÚNG GIỜ"
+      "context": "9G1203 • SUN PHUQUOC AIRWAYS | HA NOI | 07:40 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 92717835,
@@ -322,10 +324,10 @@
       "aircraft": "Boeing B737-700",
       "scheduled_time": "07:40",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "07:16",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -24,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -334,15 +336,15 @@
       "parking_bay": "4",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 00:17:21",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "07:40"
       ],
-      "context": "DV5320 • SCAT AIRLINES | ALMATY | 07:40 | ĐÚNG GIỜ"
+      "context": "DV5320 • SCAT AIRLINES | ALMATY | 07:40 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 90745048,
@@ -359,10 +361,10 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "07:45",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "07:36",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -9,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -371,15 +373,15 @@
       "parking_bay": "3",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 00:37:02",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "07:45"
       ],
-      "context": "KC173 • AIR ASTANA JSC | ASTANA | 07:45 | ĐÚNG GIỜ"
+      "context": "KC173 • AIR ASTANA JSC | ASTANA | 07:45 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 90745013,
@@ -396,10 +398,10 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "08:05",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "07:41",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -24,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -408,15 +410,15 @@
       "parking_bay": "9",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 01:00:42",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:05"
       ],
-      "context": "9G1955 • SUN PHUQUOC AIRWAYS | HO CHI MINH | 08:05 | ĐÚNG GIỜ"
+      "context": "9G1955 • SUN PHUQUOC AIRWAYS | HO CHI MINH | 08:05 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 90746605,
@@ -433,10 +435,10 @@
       "aircraft": "Boeing B767(ALL)",
       "scheduled_time": "08:15",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "08:18",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 3,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -445,15 +447,15 @@
       "parking_bay": "7",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:29:23",
+      "status": "ĐÃ HẠ CÁNH",
+      "status_code": "ARRIVED",
+      "raw_status": "ĐÃ HẠ CÁNH",
+      "source_synced_at": "2026-12-21 01:18:49",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:15"
       ],
-      "context": "KC161 • AIR ASTANA JSC | ALMATY | 08:15 | ĐÚNG GIỜ"
+      "context": "KC161 • AIR ASTANA JSC | ALMATY | 08:15 | ĐÃ HẠ CÁNH"
     },
     {
       "source_id": 90746611,
@@ -1470,10 +1472,10 @@
       "aircraft_type": "A320",
       "aircraft": "Airbus A320(ALL)",
       "scheduled_time": "12:05",
-      "estimated_time": null,
+      "estimated_time": "12:40",
       "actual_time": null,
-      "delay_minutes": null,
-      "estimated_delay_minutes": null,
+      "delay_minutes": 35,
+      "estimated_delay_minutes": 35,
       "actual_delay_minutes": null,
       "checkin_time": null,
       "boarding_start": null,
@@ -1483,15 +1485,16 @@
       "parking_bay": "7",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:33:20",
+      "status": "TRỄ",
+      "status_code": "RESCHEDULED",
+      "raw_status": "ĐỔI GIỜ",
+      "source_synced_at": "2026-12-21 00:18:08",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
-        "12:05"
+        "12:05",
+        "12:40"
       ],
-      "context": "FD660 • THAI AIRASIA | DON MUANG | 12:05 | ĐÚNG GIỜ"
+      "context": "FD660 • THAI AIRASIA | DON MUANG | 12:05 | 12:40 | ĐỔI GIỜ"
     },
     {
       "source_id": 90746547,
@@ -1939,43 +1942,6 @@
       "context": "9G702 • SUN PHUQUOC AIRWAYS | BANGKOK | 14:35 | ĐÚNG GIỜ"
     },
     {
-      "source_id": 92719422,
-      "direction": "arrival",
-      "operating_flight_number": "DV5330",
-      "marketing_flight_numbers": [],
-      "station": "SHIMKENT",
-      "country": "KZ",
-      "route": "CIT-PQC",
-      "market": "international",
-      "airline_code": "DV",
-      "airline_name": "SCAT AIRLINES",
-      "aircraft_type": "B737",
-      "aircraft": "Boeing B737-700",
-      "scheduled_time": "14:45",
-      "estimated_time": null,
-      "actual_time": null,
-      "delay_minutes": null,
-      "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
-      "checkin_time": null,
-      "boarding_start": null,
-      "boarding_finish": null,
-      "gate": null,
-      "belt": "6",
-      "parking_bay": "13",
-      "terminal": null,
-      "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:34:55",
-      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
-      "times": [
-        "14:45"
-      ],
-      "context": "DV5330 • SCAT AIRLINES | SHIMKENT | 14:45 | ĐÚNG GIỜ"
-    },
-    {
       "source_id": 90746537,
       "direction": "arrival",
       "operating_flight_number": "VJ984",
@@ -2013,19 +1979,19 @@
       "context": "VJ984 • VIETJET AIR | SINGAPORE | 14:45 | ĐÚNG GIỜ"
     },
     {
-      "source_id": 90745033,
+      "source_id": 92719422,
       "direction": "arrival",
-      "operating_flight_number": "9G2965",
+      "operating_flight_number": "DV5330",
       "marketing_flight_numbers": [],
-      "station": "DA NANG",
-      "country": "VN",
-      "route": "DAD-PQC",
-      "market": "domestic",
-      "airline_code": "9G",
-      "airline_name": "SUN PHUQUOC AIRWAYS",
-      "aircraft_type": "A320",
-      "aircraft": "Airbus A320(ALL)",
-      "scheduled_time": "15:00",
+      "station": "SHIMKENT",
+      "country": "KZ",
+      "route": "CIT-PQC",
+      "market": "international",
+      "airline_code": "DV",
+      "airline_name": "SCAT AIRLINES",
+      "aircraft_type": "B737",
+      "aircraft": "Boeing B737-700",
+      "scheduled_time": "14:45",
       "estimated_time": null,
       "actual_time": null,
       "delay_minutes": null,
@@ -2035,8 +2001,8 @@
       "boarding_start": null,
       "boarding_finish": null,
       "gate": null,
-      "belt": "3",
-      "parking_bay": "4",
+      "belt": "6",
+      "parking_bay": "13",
       "terminal": null,
       "checkin_row": null,
       "status": "ĐÚNG GIỜ",
@@ -2045,9 +2011,9 @@
       "source_synced_at": "2026-12-20 13:34:55",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
-        "15:00"
+        "14:45"
       ],
-      "context": "9G2965 • SUN PHUQUOC AIRWAYS | DA NANG | 15:00 | ĐÚNG GIỜ"
+      "context": "DV5330 • SCAT AIRLINES | SHIMKENT | 14:45 | ĐÚNG GIỜ"
     },
     {
       "source_id": 90746518,
@@ -2085,6 +2051,43 @@
         "15:00"
       ],
       "context": "VN1833 • VIETNAM AIRLINES | HO CHI MINH | 15:00 | ĐÚNG GIỜ"
+    },
+    {
+      "source_id": 90745033,
+      "direction": "arrival",
+      "operating_flight_number": "9G2965",
+      "marketing_flight_numbers": [],
+      "station": "DA NANG",
+      "country": "VN",
+      "route": "DAD-PQC",
+      "market": "domestic",
+      "airline_code": "9G",
+      "airline_name": "SUN PHUQUOC AIRWAYS",
+      "aircraft_type": "A320",
+      "aircraft": "Airbus A320(ALL)",
+      "scheduled_time": "15:00",
+      "estimated_time": null,
+      "actual_time": null,
+      "delay_minutes": null,
+      "estimated_delay_minutes": null,
+      "actual_delay_minutes": null,
+      "checkin_time": null,
+      "boarding_start": null,
+      "boarding_finish": null,
+      "gate": null,
+      "belt": "3",
+      "parking_bay": "4",
+      "terminal": null,
+      "checkin_row": null,
+      "status": "ĐÚNG GIỜ",
+      "status_code": "ON_TIME",
+      "raw_status": "ĐÚNG GIỜ",
+      "source_synced_at": "2026-12-20 13:34:55",
+      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
+      "times": [
+        "15:00"
+      ],
+      "context": "9G2965 • SUN PHUQUOC AIRWAYS | DA NANG | 15:00 | ĐÚNG GIỜ"
     },
     {
       "source_id": 90745004,
@@ -3124,43 +3127,6 @@
       "context": "KE485 • KOREAN AIR | INCHEON | 22:25 | ĐÚNG GIỜ"
     },
     {
-      "source_id": 92854614,
-      "direction": "arrival",
-      "operating_flight_number": "VJ337",
-      "marketing_flight_numbers": [],
-      "station": "HO CHI MINH",
-      "country": "VN",
-      "route": "SGN-PQC",
-      "market": "domestic",
-      "airline_code": "VJ",
-      "airline_name": "VIETJET AIR",
-      "aircraft_type": "A321",
-      "aircraft": "Airbus A321(ALL)",
-      "scheduled_time": "22:35",
-      "estimated_time": null,
-      "actual_time": null,
-      "delay_minutes": null,
-      "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
-      "checkin_time": null,
-      "boarding_start": null,
-      "boarding_finish": null,
-      "gate": null,
-      "belt": "2",
-      "parking_bay": "12",
-      "terminal": null,
-      "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-20 13:37:17",
-      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
-      "times": [
-        "22:35"
-      ],
-      "context": "VJ337 • VIETJET AIR | HO CHI MINH | 22:35 | ĐÚNG GIỜ"
-    },
-    {
       "source_id": 90746463,
       "direction": "arrival",
       "operating_flight_number": "TW055",
@@ -3402,28 +3368,28 @@
       "aircraft": "Airbus A330(ALL)",
       "scheduled_time": "04:30",
       "estimated_time": "06:10",
-      "actual_time": null,
+      "actual_time": "06:35",
       "delay_minutes": 100,
       "estimated_delay_minutes": 100,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 125,
       "checkin_time": null,
-      "boarding_start": null,
-      "boarding_finish": null,
+      "boarding_start": "05:52",
+      "boarding_finish": "06:09",
       "gate": "4",
       "belt": null,
       "parking_bay": "8",
       "terminal": null,
       "checkin_row": "A8-A9",
-      "status": "QUẦY THỦ TỤC ĐÃ ĐÓNG",
-      "status_code": "CHECKIN_CLOSED",
-      "raw_status": "QUẦY THỦ TỤC ĐÃ ĐÓNG",
-      "source_synced_at": "2026-12-20 22:30:10",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-20 23:36:22",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "04:30",
         "06:10"
       ],
-      "context": "VJ342 • VIETJET AIR | HO CHI MINH | 04:30 | 06:10 | QUẦY THỦ TỤC ĐÃ ĐÓNG"
+      "context": "VJ342 • VIETJET AIR | HO CHI MINH | 04:30 | 06:10 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 90744999,
@@ -3444,23 +3410,23 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "06:20",
-      "boarding_start": null,
-      "boarding_finish": null,
+      "checkin_time": null,
+      "boarding_start": "07:53",
+      "boarding_finish": "08:08",
       "gate": "2",
       "belt": null,
       "parking_bay": "10",
       "terminal": null,
-      "checkin_row": "05-06",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 06:20",
-      "source_synced_at": "2026-12-20 07:53:39",
+      "checkin_row": "03-04",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-21 01:22:45",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:20"
       ],
-      "context": "9G1202 • SUN PHUQUOC AIRWAYS | HA NOI | 08:20 | LÀM THỦ TỤC LÚC 06:20"
+      "context": "9G1202 • SUN PHUQUOC AIRWAYS | HA NOI | 08:20 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 92828276,
@@ -3481,7 +3447,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "06:45",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": null,
@@ -3489,15 +3455,15 @@
       "parking_bay": "20",
       "terminal": null,
       "checkin_row": null,
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 06:45",
-      "source_synced_at": "2026-12-20 01:50:44",
+      "status": "CHỜ LÊN TÀU BAY",
+      "status_code": "SOURCE_OTHER",
+      "raw_status": "CHỜ LÊN TÀU BAY",
+      "source_synced_at": "2026-12-21 01:30:38",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:45"
       ],
-      "context": "CHN77999 • CHARTER FLIGHT | HA NOI | 08:45 | LÀM THỦ TỤC LÚC 06:45"
+      "context": "CHN77999 • CHARTER FLIGHT | HA NOI | 08:45 | CHỜ LÊN TÀU BAY"
     },
     {
       "source_id": 90745012,
@@ -3518,23 +3484,23 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "06:45",
-      "boarding_start": null,
+      "checkin_time": null,
+      "boarding_start": "08:00",
       "boarding_finish": null,
       "gate": "3",
       "belt": null,
       "parking_bay": "9",
       "terminal": null,
-      "checkin_row": "03-04",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 06:45",
-      "source_synced_at": "2026-12-20 07:53:39",
+      "checkin_row": "05-06",
+      "status": "HÀNH KHÁCH ĐANG LÊN TÀU BAY",
+      "status_code": "SOURCE_OTHER",
+      "raw_status": "HÀNH KHÁCH ĐANG LÊN TÀU BAY",
+      "source_synced_at": "2026-12-21 01:15:41",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:45"
       ],
-      "context": "9G1954 • SUN PHUQUOC AIRWAYS | HO CHI MINH | 08:45 | LÀM THỦ TỤC LÚC 06:45"
+      "context": "9G1954 • SUN PHUQUOC AIRWAYS | HO CHI MINH | 08:45 | HÀNH KHÁCH ĐANG LÊN TÀU BAY"
     },
     {
       "source_id": 90746594,
@@ -3555,23 +3521,23 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "05:55",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
-      "gate": "6",
+      "gate": "8",
       "belt": null,
-      "parking_bay": "5",
+      "parking_bay": "8",
       "terminal": null,
-      "checkin_row": "34-35",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 05:55",
-      "source_synced_at": "2026-12-20 07:24:20",
+      "checkin_row": "33-34",
+      "status": "QUẦY THỦ TỤC ĐÃ ĐÓNG",
+      "status_code": "CHECKIN_CLOSED",
+      "raw_status": "QUẦY THỦ TỤC ĐÃ ĐÓNG",
+      "source_synced_at": "2026-12-21 01:05:26",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:55"
       ],
-      "context": "9G755 • SUN PHUQUOC AIRWAYS | KUALA LUMPUR | 08:55 | LÀM THỦ TỤC LÚC 05:55"
+      "context": "9G755 • SUN PHUQUOC AIRWAYS | KUALA LUMPUR | 08:55 | QUẦY THỦ TỤC ĐÃ ĐÓNG"
     },
     {
       "source_id": 92717818,
@@ -3592,23 +3558,23 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "06:00",
-      "boarding_start": null,
+      "checkin_time": null,
+      "boarding_start": "08:15",
       "boarding_finish": null,
       "gate": "10",
       "belt": null,
       "parking_bay": "4",
       "terminal": null,
       "checkin_row": "28-29",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 06:00",
-      "source_synced_at": "2026-12-20 20:56:23",
+      "status": "HÀNH KHÁCH ĐANG LÊN TÀU BAY",
+      "status_code": "SOURCE_OTHER",
+      "raw_status": "HÀNH KHÁCH ĐANG LÊN TÀU BAY",
+      "source_synced_at": "2026-12-21 01:15:41",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "09:00"
       ],
-      "context": "DV5305 • SCAT AIRLINES | MOLDOVA | 09:00 | LÀM THỦ TỤC LÚC 06:00"
+      "context": "DV5305 • SCAT AIRLINES | MOLDOVA | 09:00 | HÀNH KHÁCH ĐANG LÊN TÀU BAY"
     },
     {
       "source_id": 90746603,
@@ -3621,8 +3587,8 @@
       "market": "domestic",
       "airline_code": "VJ",
       "airline_name": "VIETJET AIR",
-      "aircraft_type": "AT72",
-      "aircraft": "AT72",
+      "aircraft_type": "A321",
+      "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "09:15",
       "estimated_time": null,
       "actual_time": null,
@@ -3640,7 +3606,7 @@
       "status": "LÀM THỦ TỤC LÚC",
       "status_code": "CHECKIN_SCHEDULED",
       "raw_status": "LÀM THỦ TỤC LÚC 07:15",
-      "source_synced_at": "2026-12-20 21:55:28",
+      "source_synced_at": "2026-12-21 01:34:34",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "09:15"
@@ -3666,7 +3632,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "06:30",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "11",
@@ -3674,15 +3640,15 @@
       "parking_bay": "3",
       "terminal": null,
       "checkin_row": "16-17",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 06:30",
-      "source_synced_at": "2026-12-20 07:57:36",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-20 23:30:52",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "09:30"
       ],
-      "context": "KC174 • AIR ASTANA JSC | ASTANA | 09:30 | LÀM THỦ TỤC LÚC 06:30"
+      "context": "KC174 • AIR ASTANA JSC | ASTANA | 09:30 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746589,
@@ -3703,23 +3669,23 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:35",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "2",
       "belt": null,
       "parking_bay": "10",
       "terminal": null,
-      "checkin_row": "08-10",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:35",
-      "source_synced_at": "2026-12-20 07:53:39",
+      "checkin_row": "09-10",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:40:58",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "09:35"
       ],
-      "context": "VN1822 • VIETNAM AIRLINES | HO CHI MINH | 09:35 | LÀM THỦ TỤC LÚC 07:35"
+      "context": "VN1822 • VIETNAM AIRLINES | HO CHI MINH | 09:35 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 92868553,
@@ -3740,7 +3706,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "06:45",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "9",
@@ -3748,15 +3714,15 @@
       "parking_bay": "7",
       "terminal": null,
       "checkin_row": "20-21",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 06:45",
-      "source_synced_at": "2026-12-20 07:57:36",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-20 23:45:50",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "09:45"
       ],
-      "context": "KC162 • AIR ASTANA JSC | ALMATY | 09:45 | LÀM THỦ TỤC LÚC 06:45"
+      "context": "KC162 • AIR ASTANA JSC | ALMATY | 09:45 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746586,
@@ -3777,23 +3743,23 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:50",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "3",
       "belt": null,
       "parking_bay": "9",
       "terminal": null,
-      "checkin_row": "05-07",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:50",
-      "source_synced_at": "2026-12-20 07:53:39",
+      "checkin_row": "06-08",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:59:54",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "09:50"
       ],
-      "context": "VN1236 • VIETNAM AIRLINES | HA NOI | 09:50 | LÀM THỦ TỤC LÚC 07:50"
+      "context": "VN1236 • VIETNAM AIRLINES | HA NOI | 09:50 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746581,
@@ -3814,7 +3780,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:05",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "10",
@@ -3822,15 +3788,15 @@
       "parking_bay": "4",
       "terminal": null,
       "checkin_row": "43-45",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:05",
-      "source_synced_at": "2026-12-20 07:31:30",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:05:31",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "10:05"
       ],
-      "context": "AK544 • AIR ASIA | KUALA LUMPUR | 10:05 | LÀM THỦ TỤC LÚC 07:05"
+      "context": "AK544 • AIR ASIA | KUALA LUMPUR | 10:05 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746601,
@@ -3851,7 +3817,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "08:15",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "12",
@@ -3859,15 +3825,15 @@
       "parking_bay": "21",
       "terminal": null,
       "checkin_row": "A3-A4",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 08:15",
-      "source_synced_at": "2026-12-20 11:31:41",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 01:15:41",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "10:15"
       ],
-      "context": "VJ450 • VIETJET AIR | HA NOI | 10:15 | LÀM THỦ TỤC LÚC 08:15"
+      "context": "VJ450 • VIETJET AIR | HA NOI | 10:15 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746583,
@@ -3888,7 +3854,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:25",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "6",
@@ -3896,15 +3862,15 @@
       "parking_bay": "6",
       "terminal": null,
       "checkin_row": "31-32",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:25",
-      "source_synced_at": "2026-12-20 07:27:29",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:25:13",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "10:25"
       ],
-      "context": "9G729 • SUN PHUQUOC AIRWAYS | SINGAPORE | 10:25 | LÀM THỦ TỤC LÚC 07:25"
+      "context": "9G729 • SUN PHUQUOC AIRWAYS | SINGAPORE | 10:25 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746580,
@@ -3925,7 +3891,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:30",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "5",
@@ -3933,15 +3899,15 @@
       "parking_bay": "17",
       "terminal": null,
       "checkin_row": "50-52",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:30",
-      "source_synced_at": "2026-12-20 07:58:24",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:30:45",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "10:30"
       ],
-      "context": "UO599 • HONG KONG EXPRESS AIRWAYS LIMITED | HONG KONG | 10:30 | LÀM THỦ TỤC LÚC 07:30"
+      "context": "UO599 • HONG KONG EXPRESS AIRWAYS LIMITED | HONG KONG | 10:30 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 90746577,
@@ -3999,7 +3965,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:40",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "10",
@@ -4007,15 +3973,15 @@
       "parking_bay": "5",
       "terminal": null,
       "checkin_row": "29-30",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:40",
-      "source_synced_at": "2026-12-20 07:27:29",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:40:11",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "10:40"
       ],
-      "context": "9G701 • SUN PHUQUOC AIRWAYS | BANGKOK | 10:40 | LÀM THỦ TỤC LÚC 07:40"
+      "context": "9G701 • SUN PHUQUOC AIRWAYS | BANGKOK | 10:40 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 92970349,
@@ -4036,7 +4002,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "07:40",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "8",
@@ -4044,15 +4010,15 @@
       "parking_bay": "8",
       "terminal": null,
       "checkin_row": "24-26",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 07:40",
-      "source_synced_at": "2026-12-20 11:33:16",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 00:40:11",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "10:40"
       ],
-      "context": "VJ6853 • VIETJET AIR | KAZAN | 10:40 | LÀM THỦ TỤC LÚC 07:40"
+      "context": "VJ6853 • VIETJET AIR | KAZAN | 10:40 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 92691707,
@@ -4110,7 +4076,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "08:20",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "11",
@@ -4118,15 +4084,15 @@
       "parking_bay": "3",
       "terminal": null,
       "checkin_row": "33-34",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 08:20",
-      "source_synced_at": "2026-12-20 07:27:29",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-21 01:20:24",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "11:20"
       ],
-      "context": "9G510 • SUN PHUQUOC AIRWAYS | TAIPEI | 11:20 | LÀM THỦ TỤC LÚC 08:20"
+      "context": "9G510 • SUN PHUQUOC AIRWAYS | TAIPEI | 11:20 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 92718622,
@@ -4265,11 +4231,11 @@
       "belt": null,
       "parking_bay": "11",
       "terminal": null,
-      "checkin_row": "46-49",
+      "checkin_row": "47-49",
       "status": "LÀM THỦ TỤC LÚC",
       "status_code": "CHECKIN_SCHEDULED",
       "raw_status": "LÀM THỦ TỤC LÚC 09:00",
-      "source_synced_at": "2026-12-20 21:46:46",
+      "source_synced_at": "2026-12-21 00:09:28",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "12:00"
@@ -4409,7 +4375,7 @@
       "checkin_time": "10:05",
       "boarding_start": null,
       "boarding_finish": null,
-      "gate": "3",
+      "gate": "13",
       "belt": null,
       "parking_bay": "12",
       "terminal": null,
@@ -4417,7 +4383,7 @@
       "status": "LÀM THỦ TỤC LÚC",
       "status_code": "CHECKIN_SCHEDULED",
       "raw_status": "LÀM THỦ TỤC LÚC 10:05",
-      "source_synced_at": "2026-12-20 14:29:26",
+      "source_synced_at": "2026-12-20 23:55:17",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "12:05"
@@ -4612,43 +4578,6 @@
       "context": "9G1964 • SUN PHUQUOC AIRWAYS | HO CHI MINH | 12:35 | LÀM THỦ TỤC LÚC 10:35"
     },
     {
-      "source_id": 90746549,
-      "direction": "departure",
-      "operating_flight_number": "FD661",
-      "marketing_flight_numbers": [],
-      "station": "DON MUANG",
-      "country": "TH",
-      "route": "PQC-DMK",
-      "market": "international",
-      "airline_code": "FD",
-      "airline_name": "THAI AIRASIA",
-      "aircraft_type": "A320",
-      "aircraft": "Airbus A320(ALL)",
-      "scheduled_time": "12:35",
-      "estimated_time": null,
-      "actual_time": null,
-      "delay_minutes": null,
-      "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
-      "checkin_time": "09:35",
-      "boarding_start": null,
-      "boarding_finish": null,
-      "gate": "9",
-      "belt": null,
-      "parking_bay": "7",
-      "terminal": null,
-      "checkin_row": "24-26",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 09:35",
-      "source_synced_at": "2026-12-20 21:49:08",
-      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
-      "times": [
-        "12:35"
-      ],
-      "context": "FD661 • THAI AIRASIA | DON MUANG | 12:35 | LÀM THỦ TỤC LÚC 09:35"
-    },
-    {
       "source_id": 93012207,
       "direction": "departure",
       "operating_flight_number": "IX3541",
@@ -4667,7 +4596,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": null,
+      "checkin_time": "10:05",
       "boarding_start": null,
       "boarding_finish": null,
       "gate": null,
@@ -4675,15 +4604,15 @@
       "parking_bay": "17",
       "terminal": null,
       "checkin_row": null,
-      "status": "CHUYẾN BAY FERRY",
-      "status_code": "SOURCE_OTHER",
-      "raw_status": "CHUYẾN BAY FERRY",
-      "source_synced_at": "2026-12-20 04:39:16",
+      "status": "LÀM THỦ TỤC LÚC",
+      "status_code": "CHECKIN_SCHEDULED",
+      "raw_status": "LÀM THỦ TỤC LÚC 10:05",
+      "source_synced_at": "2026-12-21 01:21:11",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "13:05"
       ],
-      "context": "IX3541 • AIR INDIA EXPRESS | DELHI | 13:05 | CHUYẾN BAY FERRY"
+      "context": "IX3541 • AIR INDIA EXPRESS | DELHI | 13:05 | LÀM THỦ TỤC LÚC 10:05"
     },
     {
       "source_id": 90745045,
@@ -4721,6 +4650,44 @@
         "13:05"
       ],
       "context": "9G751 • SUN PHUQUOC AIRWAYS | KUALA LUMPUR | 13:05 | LÀM THỦ TỤC LÚC 10:05"
+    },
+    {
+      "source_id": 90746549,
+      "direction": "departure",
+      "operating_flight_number": "FD661",
+      "marketing_flight_numbers": [],
+      "station": "DON MUANG",
+      "country": "TH",
+      "route": "PQC-DMK",
+      "market": "international",
+      "airline_code": "FD",
+      "airline_name": "THAI AIRASIA",
+      "aircraft_type": "A320",
+      "aircraft": "Airbus A320(ALL)",
+      "scheduled_time": "12:35",
+      "estimated_time": "13:15",
+      "actual_time": null,
+      "delay_minutes": 40,
+      "estimated_delay_minutes": 40,
+      "actual_delay_minutes": null,
+      "checkin_time": "10:15",
+      "boarding_start": null,
+      "boarding_finish": null,
+      "gate": "9",
+      "belt": null,
+      "parking_bay": "7",
+      "terminal": null,
+      "checkin_row": "24-26",
+      "status": "LÀM THỦ TỤC LÚC",
+      "status_code": "CHECKIN_SCHEDULED",
+      "raw_status": "LÀM THỦ TỤC LÚC 10:15",
+      "source_synced_at": "2026-12-21 00:18:08",
+      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
+      "times": [
+        "12:35",
+        "13:15"
+      ],
+      "context": "FD661 • THAI AIRASIA | DON MUANG | 12:35 | 13:15 | LÀM THỦ TỤC LÚC 10:15"
     },
     {
       "source_id": 90746554,
@@ -5575,43 +5542,6 @@
       "context": "VZ983 • THAI VIETJET AIR | BANGKOK | 17:05 | LÀM THỦ TỤC LÚC 14:05"
     },
     {
-      "source_id": 92800274,
-      "direction": "departure",
-      "operating_flight_number": "VJ5561",
-      "marketing_flight_numbers": [],
-      "station": "NOVOSIBIRSK",
-      "country": "RU",
-      "route": "PQC-OVB",
-      "market": "international",
-      "airline_code": "VJ",
-      "airline_name": "VIETJET AIR",
-      "aircraft_type": "A330",
-      "aircraft": "Airbus A330(ALL)",
-      "scheduled_time": "17:20",
-      "estimated_time": null,
-      "actual_time": null,
-      "delay_minutes": null,
-      "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
-      "checkin_time": "14:20",
-      "boarding_start": null,
-      "boarding_finish": null,
-      "gate": "8",
-      "belt": null,
-      "parking_bay": "8",
-      "terminal": null,
-      "checkin_row": "46-49",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 14:20",
-      "source_synced_at": "2026-12-20 21:56:15",
-      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
-      "times": [
-        "17:20"
-      ],
-      "context": "VJ5561 • VIETJET AIR | NOVOSIBIRSK | 17:20 | LÀM THỦ TỤC LÚC 14:20"
-    },
-    {
       "source_id": 90746515,
       "direction": "departure",
       "operating_flight_number": "VJ442",
@@ -6171,6 +6101,44 @@
       "context": "9G1244 • SUN PHUQUOC AIRWAYS | HA NOI | 21:35 | LÀM THỦ TỤC LÚC 19:35"
     },
     {
+      "source_id": 92800274,
+      "direction": "departure",
+      "operating_flight_number": "VJ5561",
+      "marketing_flight_numbers": [],
+      "station": "NOVOSIBIRSK",
+      "country": "RU",
+      "route": "PQC-OVB",
+      "market": "international",
+      "airline_code": "VJ",
+      "airline_name": "VIETJET AIR",
+      "aircraft_type": "A330",
+      "aircraft": "Airbus A330(ALL)",
+      "scheduled_time": "17:20",
+      "estimated_time": "22:10",
+      "actual_time": null,
+      "delay_minutes": 290,
+      "estimated_delay_minutes": 290,
+      "actual_delay_minutes": null,
+      "checkin_time": "19:10",
+      "boarding_start": null,
+      "boarding_finish": null,
+      "gate": "8",
+      "belt": null,
+      "parking_bay": "8",
+      "terminal": null,
+      "checkin_row": "46-49",
+      "status": "LÀM THỦ TỤC LÚC",
+      "status_code": "CHECKIN_SCHEDULED",
+      "raw_status": "LÀM THỦ TỤC LÚC 19:10",
+      "source_synced_at": "2026-12-21 00:52:49",
+      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
+      "times": [
+        "17:20",
+        "22:10"
+      ],
+      "context": "VJ5561 • VIETJET AIR | NOVOSIBIRSK | 17:20 | 22:10 | LÀM THỦ TỤC LÚC 19:10"
+    },
+    {
       "source_id": 90746469,
       "direction": "departure",
       "operating_flight_number": "LJ136",
@@ -6317,43 +6285,6 @@
         "23:15"
       ],
       "context": "7C2316 • JEJU AIR | INCHEON | 23:15 | LÀM THỦ TỤC LÚC 20:15"
-    },
-    {
-      "source_id": 92854605,
-      "direction": "departure",
-      "operating_flight_number": "VJ968",
-      "marketing_flight_numbers": [],
-      "station": "BUSAN",
-      "country": "KR",
-      "route": "PQC-PUS",
-      "market": "international",
-      "airline_code": "VJ",
-      "airline_name": "VIETJET AIR",
-      "aircraft_type": "A321",
-      "aircraft": "Airbus A321(ALL)",
-      "scheduled_time": "23:40",
-      "estimated_time": null,
-      "actual_time": "00:01",
-      "delay_minutes": null,
-      "estimated_delay_minutes": null,
-      "actual_delay_minutes": 21,
-      "checkin_time": null,
-      "boarding_start": null,
-      "boarding_finish": null,
-      "gate": "11",
-      "belt": null,
-      "parking_bay": "12",
-      "terminal": null,
-      "checkin_row": "15-17",
-      "status": "ĐÃ CẤT CÁNH",
-      "status_code": "DEPARTED",
-      "raw_status": "ĐÃ CẤT CÁNH",
-      "source_synced_at": "2026-12-20 17:02:36",
-      "timing_source": "SUN_AIRPORT_OFFICIAL_API",
-      "times": [
-        "23:40"
-      ],
-      "context": "VJ968 • VIETJET AIR | BUSAN | 23:40 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 90746460,
