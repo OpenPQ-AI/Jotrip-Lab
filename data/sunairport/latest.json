@@ -3,7 +3,7 @@
   "parser_version": "sunairport-api-v3.0",
   "normalization_version": "jotrip-airport-v3.0",
   "report_state": "REPORT_READY",
-  "collected_at_vn": "2026-12-23T01:06:56+07:00",
+  "collected_at_vn": "2026-12-23T05:57:53+07:00",
   "source_date": "2026-12-23",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
@@ -12,7 +12,7 @@
     "acquisition": "Direct official JSON API via JoTrip AutoSync",
     "paid_services_used": false
   },
-  "page_last_updated": "Official API fetched 01:06",
+  "page_last_updated": "Official API fetched 05:57",
   "counts": {
     "arrivals": 85,
     "departures": 93,
@@ -81,18 +81,15 @@
       "VLADIVOSTOK": 1
     },
     "arrivals_by_status": {
-      "ĐÚNG GIỜ": 80,
-      "TRỄ": 4,
+      "ĐÚNG GIỜ": 79,
+      "TRỄ": 5,
       "ĐÃ HẠ CÁNH": 1
     },
     "departures_by_status": {
-      "LÀM THỦ TỤC LÚC": 79,
-      "ĐÃ CẤT CÁNH": 5,
+      "LÀM THỦ TỤC LÚC": 76,
+      "ĐÃ CẤT CÁNH": 12,
       "CHUYẾN BAY FERRY": 3,
-      "CỬA KHỞI HÀNH ĐÃ ĐÓNG": 2,
-      "TRỄ": 2,
-      "ĐANG LÀM THỦ TỤC": 1,
-      "QUẦY THỦ TỤC ĐÃ ĐÓNG": 1
+      "ĐANG LÀM THỦ TỤC": 2
     },
     "arrivals_by_time_bank": {
       "09:00-11:59": 21,
@@ -136,10 +133,10 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "00:05",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "23:28",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": -37,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -151,7 +148,7 @@
       "status": "ĐÃ HẠ CÁNH",
       "status_code": "ARRIVED",
       "raw_status": "ĐÃ HẠ CÁNH",
-      "source_synced_at": "2026-12-22 16:51:11",
+      "source_synced_at": "2026-12-22 18:41:40",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "00:05"
@@ -185,15 +182,15 @@
       "parking_bay": "5",
       "terminal": null,
       "checkin_row": null,
-      "status": "ĐÚNG GIỜ",
-      "status_code": "ON_TIME",
-      "raw_status": "ĐÚNG GIỜ",
-      "source_synced_at": "2026-12-22 12:44:15",
+      "status": "TRỄ",
+      "status_code": "DELAYED",
+      "raw_status": "TRỄ",
+      "source_synced_at": "2026-12-22 22:45:12",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "05:45"
       ],
-      "context": "9G455 • SUN PHUQUOC AIRWAYS | INCHEON | 05:45 | ĐÚNG GIỜ"
+      "context": "9G455 • SUN PHUQUOC AIRWAYS | INCHEON | 05:45 | TRỄ"
     },
     {
       "source_id": 95869276,
@@ -3363,10 +3360,10 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "23:40",
       "estimated_time": "00:10",
-      "actual_time": null,
+      "actual_time": "01:15",
       "delay_minutes": 30,
       "estimated_delay_minutes": 30,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 95,
       "checkin_time": null,
       "boarding_start": "00:25",
       "boarding_finish": "00:38",
@@ -3375,16 +3372,16 @@
       "parking_bay": "4",
       "terminal": null,
       "checkin_row": "11-13",
-      "status": "TRỄ",
-      "status_code": "RESCHEDULED",
-      "raw_status": "CHUYẾN BAY 22/12 CỬA KHỞI HÀNH ĐÃ ĐÓNG",
-      "source_synced_at": "2026-12-22 17:39:21",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "CHUYẾN BAY 22/12 ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 18:28:14",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "23:40",
         "00:10"
       ],
-      "context": "VJ968 • VIETJET AIR | BUSAN | 23:40 | 00:10 | CHUYẾN BAY 22/12 CỬA KHỞI HÀNH ĐÃ ĐÓNG"
+      "context": "VJ968 • VIETJET AIR | BUSAN | 23:40 | 00:10 | CHUYẾN BAY 22/12 ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 94284935,
@@ -3439,10 +3436,10 @@
       "aircraft": "Boeing B737-700",
       "scheduled_time": "00:30",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "01:23",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 53,
       "checkin_time": null,
       "boarding_start": "00:20",
       "boarding_finish": "00:36",
@@ -3451,15 +3448,15 @@
       "parking_bay": "11",
       "terminal": null,
       "checkin_row": "19-21",
-      "status": "CỬA KHỞI HÀNH ĐÃ ĐÓNG",
-      "status_code": "SOURCE_OTHER",
-      "raw_status": "CỬA KHỞI HÀNH ĐÃ ĐÓNG",
-      "source_synced_at": "2026-12-22 17:38:33",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 18:37:44",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "00:30"
       ],
-      "context": "ZE982 • EASTARJET | BUSAN | 00:30 | CỬA KHỞI HÀNH ĐÃ ĐÓNG"
+      "context": "ZE982 • EASTARJET | BUSAN | 00:30 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 94481812,
@@ -3476,10 +3473,10 @@
       "aircraft": "Airbus A330(ALL)",
       "scheduled_time": "00:40",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "02:13",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 93,
       "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
@@ -3488,15 +3485,15 @@
       "parking_bay": "13A",
       "terminal": null,
       "checkin_row": null,
-      "status": "TRỄ",
-      "status_code": "DELAYED",
-      "raw_status": "CHUYẾN BAY FERRY TRỄ",
-      "source_synced_at": "2026-12-22 17:40:08",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "CHUYẾN BAY FERRY ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 19:20:25",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "00:40"
       ],
-      "context": "H47894 | OTOPENI-BUCHAREST | 00:40 | CHUYẾN BAY FERRY TRỄ"
+      "context": "H47894 | OTOPENI-BUCHAREST | 00:40 | CHUYẾN BAY FERRY ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 94290004,
@@ -3513,10 +3510,10 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "00:40",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "01:10",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 30,
       "checkin_time": null,
       "boarding_start": "00:35",
       "boarding_finish": "00:50",
@@ -3525,15 +3522,15 @@
       "parking_bay": "17",
       "terminal": null,
       "checkin_row": "A9",
-      "status": "CỬA KHỞI HÀNH ĐÃ ĐÓNG",
-      "status_code": "SOURCE_OTHER",
-      "raw_status": "CỬA KHỞI HÀNH ĐÃ ĐÓNG",
-      "source_synced_at": "2026-12-22 17:50:25",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 18:23:29",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "00:40"
       ],
-      "context": "VJ1332 • VIETJET AIR | HO CHI MINH | 00:40 | CỬA KHỞI HÀNH ĐÃ ĐÓNG"
+      "context": "VJ1332 • VIETJET AIR | HO CHI MINH | 00:40 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 94484317,
@@ -3550,28 +3547,28 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "01:05",
       "estimated_time": "01:55",
-      "actual_time": null,
+      "actual_time": "01:58",
       "delay_minutes": 50,
       "estimated_delay_minutes": 50,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 53,
       "checkin_time": null,
-      "boarding_start": null,
-      "boarding_finish": null,
+      "boarding_start": "01:15",
+      "boarding_finish": "01:32",
       "gate": "10",
       "belt": null,
       "parking_bay": "15",
       "terminal": null,
       "checkin_row": "30-32",
-      "status": "QUẦY THỦ TỤC ĐÃ ĐÓNG",
-      "status_code": "CHECKIN_CLOSED",
-      "raw_status": "QUẦY THỦ TỤC ĐÃ ĐÓNG",
-      "source_synced_at": "2026-12-22 18:05:23",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 18:59:02",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "01:05",
         "01:55"
       ],
-      "context": "MU6034 • CHINA EASTERN AIRLINES | PUDONG- SHANGHAI | 01:05 | 01:55 | QUẦY THỦ TỤC ĐÃ ĐÓNG"
+      "context": "MU6034 • CHINA EASTERN AIRLINES | PUDONG- SHANGHAI | 01:05 | 01:55 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 94437625,
@@ -3588,27 +3585,27 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "02:40",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "03:07",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
+      "actual_delay_minutes": 27,
       "checkin_time": null,
-      "boarding_start": null,
-      "boarding_finish": null,
+      "boarding_start": "02:07",
+      "boarding_finish": "02:20",
       "gate": "11",
       "belt": null,
       "parking_bay": "5",
       "terminal": null,
       "checkin_row": "34-35",
-      "status": "ĐANG LÀM THỦ TỤC",
-      "status_code": "CHECKIN_OPEN",
-      "raw_status": "ĐANG LÀM THỦ TỤC",
-      "source_synced_at": "2026-12-22 16:40:06",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 22:38:06",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "02:40"
       ],
-      "context": "9G450 • SUN PHUQUOC AIRWAYS | INCHEON | 02:40 | ĐANG LÀM THỦ TỤC"
+      "context": "9G450 • SUN PHUQUOC AIRWAYS | INCHEON | 02:40 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 93796827,
@@ -3629,7 +3626,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "04:55",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "11",
@@ -3637,15 +3634,15 @@
       "parking_bay": "4",
       "terminal": null,
       "checkin_row": "27-29",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 04:55",
-      "source_synced_at": "2026-12-22 05:34:03",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-22 21:55:29",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "07:55"
       ],
-      "context": "C65536 • CENTRUM AIR | TASHKENT | 07:55 | LÀM THỦ TỤC LÚC 04:55"
+      "context": "C65536 • CENTRUM AIR | TASHKENT | 07:55 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 93795222,
@@ -3814,7 +3811,7 @@
       "delay_minutes": null,
       "estimated_delay_minutes": null,
       "actual_delay_minutes": null,
-      "checkin_time": "05:55",
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "6",
@@ -3822,15 +3819,15 @@
       "parking_bay": "6",
       "terminal": null,
       "checkin_row": "33-34",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 05:55",
-      "source_synced_at": "2026-12-22 05:34:03",
+      "status": "ĐANG LÀM THỦ TỤC",
+      "status_code": "CHECKIN_OPEN",
+      "raw_status": "ĐANG LÀM THỦ TỤC",
+      "source_synced_at": "2026-12-22 22:55:27",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "08:55"
       ],
-      "context": "9G755 • SUN PHUQUOC AIRWAYS | KUALA LUMPUR | 08:55 | LÀM THỦ TỤC LÚC 05:55"
+      "context": "9G755 • SUN PHUQUOC AIRWAYS | KUALA LUMPUR | 08:55 | ĐANG LÀM THỦ TỤC"
     },
     {
       "source_id": 93796833,
@@ -6665,11 +6662,11 @@
       "aircraft": "Airbus A321(ALL)",
       "scheduled_time": "23:40",
       "estimated_time": null,
-      "actual_time": null,
+      "actual_time": "01:15",
       "delay_minutes": null,
       "estimated_delay_minutes": null,
-      "actual_delay_minutes": null,
-      "checkin_time": "20:40",
+      "actual_delay_minutes": 95,
+      "checkin_time": null,
       "boarding_start": null,
       "boarding_finish": null,
       "gate": "11",
@@ -6677,15 +6674,15 @@
       "parking_bay": "13",
       "terminal": null,
       "checkin_row": "15-17",
-      "status": "LÀM THỦ TỤC LÚC",
-      "status_code": "CHECKIN_SCHEDULED",
-      "raw_status": "LÀM THỦ TỤC LÚC 20:40",
-      "source_synced_at": "2026-12-22 06:06:23",
+      "status": "ĐÃ CẤT CÁNH",
+      "status_code": "DEPARTED",
+      "raw_status": "ĐÃ CẤT CÁNH",
+      "source_synced_at": "2026-12-22 18:16:24",
       "timing_source": "SUN_AIRPORT_OFFICIAL_API",
       "times": [
         "23:40"
       ],
-      "context": "VJ968 • VIETJET AIR | BUSAN | 23:40 | LÀM THỦ TỤC LÚC 20:40"
+      "context": "VJ968 • VIETJET AIR | BUSAN | 23:40 | ĐÃ CẤT CÁNH"
     },
     {
       "source_id": 93796681,
