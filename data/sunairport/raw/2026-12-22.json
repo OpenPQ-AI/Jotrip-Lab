@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-22",
-  "collected_at_vn": "2026-12-23T10:06:08+07:00",
+  "collected_at_vn": "2026-12-23T16:49:27+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -2944,7 +2944,11 @@
       "synced_at": "2026-12-23 01:37:33",
       "notesVn": "ĐÃ HẠ CÁNH",
       "notesEn": "ARRIVED",
-      "airlineInfo": null
+      "airlineInfo": {
+        "logo": "/cms/Airlines/hisky_logo_colored.png",
+        "contactInfo": "(+373) 22 95 55 95",
+        "website": "https://hisky.aero/en/homepage"
+      }
     },
     {
       "id": 92271406,
