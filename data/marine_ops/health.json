@@ -1,11 +1,11 @@
 {
-  "collected_at_vn": "2026-12-23T11:45:11.274290+07:00",
+  "collected_at_vn": "2026-12-23T23:22:48.962230+07:00",
   "collector_completed": true,
   "commit_succeeded": true,
   "failed_stage": null,
   "fallback_used": false,
   "job_started": true,
-  "last_successful_run": "2026-12-23T11:45:07.085966+07:00",
+  "last_successful_run": "2026-12-23T23:22:36.303631+07:00",
   "module": "Marine Operations",
   "normalization_passed": true,
   "parser_passed": true,
