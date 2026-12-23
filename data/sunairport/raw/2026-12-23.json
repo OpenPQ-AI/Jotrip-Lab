@@ -1,12 +1,12 @@
 {
-  "schema_version": "1.0-daily-raw",
+  "schema_version": "1.1-daily-raw",
   "date": "2026-12-23",
-  "collected_at_vn": "2026-12-23T23:54:06+07:00",
+  "collected_at_vn": "2026-12-24T04:41:02+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
     "api": "https://sunairport.com/phuquoc/cms/api/flights",
-    "acquisition": "Direct official JSON API via JoTrip AutoSync",
+    "acquisition": "Direct official JSON API via JoTrip AutoSync 3-day window",
     "paid_services_used": false
   },
   "arrivals": [
@@ -5917,8 +5917,8 @@
       "ckRow": "08-09",
       "belt": "",
       "gate": "12",
-      "remarks": null,
-      "synced_at": "2026-12-23 14:09:22",
+      "remarks": "GIO MOI 2030 TRE25P(RA)",
+      "synced_at": "2026-12-23 17:04:15",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
@@ -6127,8 +6127,8 @@
       "ckRow": "08-09",
       "belt": "",
       "gate": "3",
-      "remarks": null,
-      "synced_at": "2026-12-23 15:50:40",
+      "remarks": "GIO MOI 2240",
+      "synced_at": "2026-12-23 17:12:10",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
@@ -6258,7 +6258,7 @@
       "aircraft": "Boeing B737-700",
       "scheduledTime": "2345",
       "estimatedTime": "2345",
-      "actualTime": "",
+      "actualTime": "0010+",
       "boardingStart": "2320",
       "boardingFinish": "2335",
       "codeShare": "VN3414-DL7866",
@@ -6267,10 +6267,10 @@
       "ckRow": "22-25",
       "belt": "",
       "gate": "8",
-      "remarks": null,
-      "synced_at": "2026-12-23 16:46:04",
-      "notesVn": "CỬA KHỞI HÀNH ĐÃ ĐÓNG",
-      "notesEn": "GATE CLOSED",
+      "remarks": "AT/10P",
+      "synced_at": "2026-12-23 18:31:58",
+      "notesVn": "ĐÃ CẤT CÁNH",
+      "notesEn": "DEPARTED",
       "airlineInfo": {
         "logo": "/cms/Airlines/Korean Air.png",
         "contactInfo": "(82-2) 2656 2001",
