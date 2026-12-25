@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-24",
-  "collected_at_vn": "2026-12-25T07:53:51+07:00",
+  "collected_at_vn": "2026-12-25T14:09:58+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -3958,7 +3958,7 @@
       "belt": "",
       "gate": "13",
       "remarks": null,
-      "synced_at": "2026-12-25 00:53:28",
+      "synced_at": "2026-12-25 07:09:18",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
