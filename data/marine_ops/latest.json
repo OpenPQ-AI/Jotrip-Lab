@@ -11,115 +11,19 @@
       "confidence_cap": 100,
       "evidence": [
         {
-          "call_sign": "3WPT7",
-          "category": "fast_boat",
-          "departure_port": "CANG BAI VONG KGIANG",
-          "evidence_class": "DIRECT",
-          "imo": "9847762",
-          "issued_at_text": "26/12/2026 07:41",
-          "permit_number": "10114.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "PHU QUOC EXPRESS 6"
-        },
-        {
-          "call_sign": "3WNM9",
-          "category": "fast_boat",
-          "departure_port": "Cảng Thổ Châu",
-          "evidence_class": "DIRECT",
-          "imo": "9784996",
-          "issued_at_text": "26/12/2026 07:39",
-          "permit_number": "10113.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "SUPERDONG VIII"
-        },
-        {
-          "call_sign": "3WML9",
-          "category": "fast_boat",
-          "departure_port": "CANG BAI VONG KGIANG",
-          "evidence_class": "DIRECT",
-          "imo": "9784946",
-          "issued_at_text": "26/12/2026 07:32",
-          "permit_number": "10115.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "SUPERDONG VII"
-        },
-        {
           "call_sign": "3WDS9",
           "category": "fast_boat",
-          "departure_port": "CANG RACH GIA KG",
+          "departure_port": "CANG NAM DU KGIANG",
           "evidence_class": "DIRECT",
           "imo": "9647265",
-          "issued_at_text": "26/12/2026 07:19",
-          "permit_number": "4045.2026.RG/KGG",
+          "issued_at_text": "26/12/2026 10:48",
+          "permit_number": "621.2026.ND/KGG",
           "source": "PORT_CLEARANCE_KGG",
           "source_tier": "PERMIT_PORT",
           "vessel_name": "SUPERDONG IV"
-        },
-        {
-          "call_sign": "XVJO9",
-          "category": "fast_boat",
-          "departure_port": "CANG RACH GIA KG",
-          "evidence_class": "DIRECT",
-          "imo": "9806603",
-          "issued_at_text": "26/12/2026 06:47",
-          "permit_number": "4044.2026.RG/KGG",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "SUPERDONG X"
-        },
-        {
-          "call_sign": "3WQG7",
-          "category": "fast_boat",
-          "departure_port": "CANG BAI VONG KGIANG",
-          "evidence_class": "DIRECT",
-          "imo": "9847774",
-          "issued_at_text": "26/12/2026 06:46",
-          "permit_number": "10112.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "PHU QUOC EXPRESS 8"
-        },
-        {
-          "call_sign": "XVII2",
-          "category": "fast_boat",
-          "departure_port": "CANG RACH GIA KG",
-          "evidence_class": "DIRECT",
-          "imo": "9945801",
-          "issued_at_text": "26/12/2026 06:34",
-          "permit_number": "4043.2026.RG/KGG",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "PHU QUOC EXPRESS 18"
-        },
-        {
-          "call_sign": "3WPL7",
-          "category": "fast_boat",
-          "departure_port": "CANG HA TIEN KG",
-          "evidence_class": "DIRECT",
-          "imo": "9858632",
-          "issued_at_text": "26/12/2026 06:28",
-          "permit_number": "6569.2026/KGG.HT",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "PHU QUOC EXPRESS 9"
-        },
-        {
-          "call_sign": "XVRH",
-          "category": "fast_boat",
-          "departure_port": "CANG HA TIEN KG",
-          "evidence_class": "DIRECT",
-          "imo": "9622277",
-          "issued_at_text": "26/12/2026 06:24",
-          "permit_number": "6568.2026/KGG.HT",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "SUPERDONG III"
         }
       ],
-      "evidence_count": 9,
+      "evidence_count": 1,
       "source_tiers": [
         "PERMIT_PORT"
       ],
@@ -129,16 +33,16 @@
       "confidence_cap": 100,
       "evidence": [
         {
-          "call_sign": "XVKQ7",
+          "call_sign": "3WHL7",
           "category": "ferry",
-          "departure_port": "CANG THACH THOI KG",
+          "departure_port": "CANG HOA BINH KGIANG",
           "evidence_class": "DIRECT",
-          "imo": "XVKQ7",
-          "issued_at_text": "26/12/2026 07:24",
-          "permit_number": "6571.2026/KGG.HT",
+          "imo": "9819973",
+          "issued_at_text": "26/12/2026 11:26",
+          "permit_number": "10127.2026/KGG.PQ",
           "source": "PORT_CLEARANCE_KGG",
           "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 20"
+          "vessel_name": "BINH AN HA TIEN 02"
         },
         {
           "call_sign": "3WHL7",
@@ -147,46 +51,46 @@
           "evidence_class": "DIRECT",
           "imo": "9819973",
           "issued_at_text": "26/12/2026 07:22",
-          "permit_number": "6571.2026/KGG.HT",
+          "permit_number": "6570.2026/KGG.HT",
           "source": "PORT_CLEARANCE_KGG",
           "source_tier": "PERMIT_PORT",
           "vessel_name": "BINH AN HA TIEN 02"
         },
         {
-          "call_sign": "XVAV7",
+          "call_sign": "XVHW3",
           "category": "ferry",
           "departure_port": "CANG QUOC CHANH KG",
           "evidence_class": "DIRECT",
-          "imo": "1110606",
-          "issued_at_text": "26/12/2026 06:43",
-          "permit_number": "10111.2026/KGG.PQ",
-          "source": "PORT_CLEARANCE_KGG",
-          "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 18"
-        },
-        {
-          "call_sign": "XVHW3",
-          "category": "ferry",
-          "departure_port": "CANG RACH GIA KG",
-          "evidence_class": "DIRECT",
           "imo": "9892420",
-          "issued_at_text": "26/12/2026 06:30",
-          "permit_number": "4042.2026.RG/KGG",
+          "issued_at_text": "26/12/2026 10:52",
+          "permit_number": "10126.2026/KGG.PQ",
           "source": "PORT_CLEARANCE_KGG",
           "source_tier": "PERMIT_PORT",
           "vessel_name": "THRIVING 9"
         },
         {
-          "call_sign": "3WPA9",
+          "call_sign": "XVKQ7",
           "category": "ferry",
-          "departure_port": "CANG THACH THOI KG",
+          "departure_port": "CANG QUOC CHANH KG",
           "evidence_class": "DIRECT",
-          "imo": "9795361",
-          "issued_at_text": "26/12/2026 05:52",
-          "permit_number": "6567.2026/KGG.HT",
+          "imo": "XVKQ7",
+          "issued_at_text": "26/12/2026 10:48",
+          "permit_number": "10125.2026/KGG.PQ",
           "source": "PORT_CLEARANCE_KGG",
           "source_tier": "PERMIT_PORT",
-          "vessel_name": "THRIVING 3"
+          "vessel_name": "THRIVING 20"
+        },
+        {
+          "call_sign": "XVCS7",
+          "category": "ferry",
+          "departure_port": "CANG BINH AN KGIANG",
+          "evidence_class": "DIRECT",
+          "imo": "9850484",
+          "issued_at_text": "26/12/2026 10:42",
+          "permit_number": "6574.2026/KGG.HT",
+          "source": "PORT_CLEARANCE_KGG",
+          "source_tier": "PERMIT_PORT",
+          "vessel_name": "BINH AN HA TIEN 03"
         },
         {
           "category": "ferry",
@@ -277,7 +181,7 @@
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-26T07:46:46.886459+07:00",
+  "collected_at_vn": "2026-12-26T11:33:09.940931+07:00",
   "errors": [],
   "market_condition_not_data_system_condition": true,
   "rules": {
