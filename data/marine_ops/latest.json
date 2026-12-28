@@ -39,14 +39,6 @@
           "source": "THANH_THOI_OPERATOR",
           "source_tier": "OPERATOR",
           "status": "Đã xuất bến",
-          "vessel_name": "Thriving 16"
-        },
-        {
-          "category": "ferry",
-          "evidence_class": "DIRECT",
-          "source": "THANH_THOI_OPERATOR",
-          "source_tier": "OPERATOR",
-          "status": "Đã xuất bến",
           "vessel_name": "Thriving 17"
         },
         {
@@ -96,6 +88,14 @@
           "source_tier": "OPERATOR",
           "status": "Đã xuất bến",
           "vessel_name": "Thriving 8"
+        },
+        {
+          "category": "ferry",
+          "evidence_class": "DIRECT",
+          "source": "THANH_THOI_OPERATOR",
+          "source_tier": "OPERATOR",
+          "status": "Đã xuất bến",
+          "vessel_name": "Thriving 9"
         }
       ],
       "evidence_count": 10,
@@ -105,7 +105,7 @@
       "state": "DIRECT_CONFIRMED"
     }
   },
-  "collected_at_vn": "2026-12-27T22:56:19.661665+07:00",
+  "collected_at_vn": "2026-12-28T07:28:02.636374+07:00",
   "errors": [
     {
       "error": "SSLError: HTTPSConnectionPool(host='hanghai.moc.gov.vn', port=443): Max retries exceeded with url: /giay-phep-roi-cang (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
@@ -121,5 +121,5 @@
     "permit_or_departure_slip_is_direct": true
   },
   "schema_version": "marine-ops-1.0",
-  "source_date": "27/12/2026"
+  "source_date": "28/12/2026"
 }
