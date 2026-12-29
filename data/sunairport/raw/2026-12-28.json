@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-28",
-  "collected_at_vn": "2026-12-29T09:32:54+07:00",
+  "collected_at_vn": "2026-12-29T16:56:29+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -2674,7 +2674,7 @@
       "id": 101488186,
       "flightNo": "VU1421",
       "airline": "VU",
-      "airlineName": "VIETRAVEL AIRLINES",
+      "airlineName": "VIETPHOENIXAIR",
       "flightDate": "2026-12-28T00:00:00+00:00",
       "route": "SGN-PQC",
       "natureOfFlight": "---",
@@ -2696,7 +2696,7 @@
       "belt": "4",
       "gate": "",
       "remarks": "CHÈN LẦN 20H55",
-      "synced_at": "2026-12-28 14:00:14",
+      "synced_at": "2026-12-29 08:17:50",
       "notesVn": "ĐÃ HẠ CÁNH",
       "notesEn": "ARRIVED",
       "airlineInfo": {
