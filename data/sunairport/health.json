@@ -8,13 +8,13 @@
   "normalization_passed": false,
   "qa_passed": false,
   "commit_succeeded": true,
-  "collected_at_vn": "2026-12-29T17:40:19.441Z",
+  "collected_at_vn": "2026-12-29T22:50:34.805Z",
   "source_date": null,
   "retry_count": 0,
   "last_successful_run": "2026-12-29T16:56:27+07:00",
   "fallback_used": false,
   "failed_stage": "COLLECT",
-  "run_id": "52577081197",
+  "run_id": "52630973594",
   "evidence_class": "DIRECT",
   "root_cause": "NGUYÊN NHÂN CHƯA XÁC ĐỊNH - xem log/artifact"
 }
