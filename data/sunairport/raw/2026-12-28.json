@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1-daily-raw",
   "date": "2026-12-28",
-  "collected_at_vn": "2026-12-29T02:26:48+07:00",
+  "collected_at_vn": "2026-12-29T09:32:54+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
@@ -2700,9 +2700,9 @@
       "notesVn": "ĐÃ HẠ CÁNH",
       "notesEn": "ARRIVED",
       "airlineInfo": {
-        "logo": "/cms/Airlines/Vietravel Airlines.png",
+        "logo": "/cms/Airlines/viet-phoenix-air.png",
         "contactInfo": "19006686",
-        "website": "https://www.vietravelairlines.com/"
+        "website": "https://flyvpa.vn/vn/vi"
       }
     },
     {
@@ -4372,13 +4372,13 @@
       "boardingStart": "1215",
       "boardingFinish": "1227",
       "codeShare": null,
-      "parkingBay": "20",
+      "parkingBay": "7",
       "terminal": "",
       "ckRow": "44-45",
       "belt": "",
       "gate": "10",
       "remarks": "TRE 15P: 7P RA, 2P PW, 3P RL, 3P AT",
-      "synced_at": "2026-12-28 07:25:31",
+      "synced_at": "2026-12-28 23:09:08",
       "notesVn": "ĐÃ CẤT CÁNH",
       "notesEn": "DEPARTED",
       "airlineInfo": {
