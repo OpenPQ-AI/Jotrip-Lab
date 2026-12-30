@@ -1,12 +1,12 @@
 {
-  "schema_version": "1.1-daily-raw",
+  "schema_version": "1.0-daily-raw",
   "date": "2026-12-31",
-  "collected_at_vn": "2026-12-30T17:33:29+07:00",
+  "collected_at_vn": "2026-12-31T00:56:20+07:00",
   "source": {
     "name": "Sun Airport - Phu Quoc International Airport",
     "url": "https://sunairport.com/phuquoc/vi/chuyen-bay",
     "api": "https://sunairport.com/phuquoc/cms/api/flights",
-    "acquisition": "Direct official JSON API via JoTrip AutoSync 3-day window",
+    "acquisition": "Direct official JSON API via JoTrip AutoSync",
     "paid_services_used": false
   },
   "arrivals": [
