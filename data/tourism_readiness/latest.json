@@ -1,12 +1,15 @@
 {
-  "direct_evidence_coverage_percent": 60.0,
-  "failed_sources": [],
-  "generated_at_vn": "2026-12-29T23:54:46.338183+07:00",
+  "direct_evidence_coverage_percent": 40.0,
+  "failed_sources": [
+    "SUN_AIRPORT_D0"
+  ],
+  "generated_at_vn": "2026-12-30T08:45:02.728442+07:00",
   "language_policy": "Ưu tiên tiếng Việt; chỉ giữ mã kỹ thuật, tên riêng, URL và trích dẫn nguyên văn khi cần.",
   "market_condition_not_data_system_condition": true,
   "missing_core_modules": [
+    "hotel_forward",
     "airfare",
-    "hotel_forward"
+    "aviation"
   ],
   "modules": {
     "airfare": {
@@ -14,16 +17,16 @@
       "automation_state": "FALLBACK_LIVE",
       "direct_evidence": false,
       "fixed_basket_ready": false,
-      "observed_at": "2026-12-29T11:13:53.092156+07:00",
+      "observed_at": "2026-12-30T01:08:33.937476+07:00",
       "qa_passed": true,
       "source_coverage": 0.75,
       "state": "FALLBACK_READY"
     },
     "aviation": {
-      "direct_evidence": true,
-      "observed_at": "2026-12-29T16:56:27+07:00",
-      "qa_passed": true,
-      "state": "OK"
+      "direct_evidence": false,
+      "observed_at": "2026-12-29T22:50:34.805Z",
+      "qa_passed": false,
+      "state": "FAILED"
     },
     "forward_airlift": {
       "automation_state": "PARTIAL_LIVE",
@@ -31,7 +34,7 @@
       "direct_market_coverage": 0.1667,
       "forward_airlift_signal_eligible": false,
       "market_coverage": 0.3333,
-      "observed_at": "2026-12-29T11:11:22.341302+07:00",
+      "observed_at": "2026-12-30T00:55:33.620750+07:00",
       "qa_passed": true,
       "state": "PARTIAL_READY"
     },
@@ -49,7 +52,7 @@
     },
     "marine_ops": {
       "direct_evidence": true,
-      "observed_at": "2026-12-29T12:53:16.804225+07:00",
+      "observed_at": "2026-12-30T08:44:36.595948+07:00",
       "qa_passed": true,
       "state": "OK"
     },
@@ -66,12 +69,12 @@
       "state": "OK"
     }
   },
-  "overall_completeness_percent": 60.0,
+  "overall_completeness_percent": 40.0,
   "pipeline_health_note": "Không xuất điểm tổng cho đến khi dữ liệu thực thi/QA/dự phòng phủ đủ các module lõi.",
   "pipeline_health_score": null,
   "run_status": "DEGRADED",
   "schema_version": "tourism-readiness-1.1",
-  "source_freshness_score": 11.6,
+  "source_freshness_score": 50.7,
   "sources": [
     {
       "critical_data_gaps": [],
@@ -80,7 +83,7 @@
       "direct_ingest_pass_count": 5,
       "evidence_class": "DIRECT",
       "freshness": {
-        "age_minutes": 112833.4,
+        "age_minutes": 113363.6,
         "score": 0.0,
         "state": "STALE",
         "ttl_minutes": 90
@@ -95,29 +98,29 @@
       "criticality": "CORE",
       "evidence_class": "DIRECT",
       "freshness": {
-        "age_minutes": 418.3,
-        "score": 0.0,
+        "age_minutes": 174.5,
+        "score": 0.003,
         "state": "STALE",
         "ttl_minutes": 30
       },
       "module": "aviation",
-      "observed_at": "2026-12-29T16:56:27+07:00",
+      "observed_at": "2026-12-29T22:50:34.805Z",
       "paid": false,
-      "source_date": "2026-12-29",
+      "source_date": null,
       "source_id": "SUN_AIRPORT_D0",
-      "state": "REPORT_READY"
+      "state": "FAILED"
     },
     {
       "criticality": "CORE",
       "evidence_class": "DIRECT",
       "freshness": {
-        "age_minutes": 661.5,
-        "score": 0.0,
-        "state": "STALE",
+        "age_minutes": 0.4,
+        "score": 0.9928,
+        "state": "FRESH",
         "ttl_minutes": 60
       },
       "module": "marine_ops",
-      "observed_at": "2026-12-29T12:53:16.804225+07:00",
+      "observed_at": "2026-12-30T08:44:36.595948+07:00",
       "paid": false,
       "source_id": "MARINE_PERMIT_KGG",
       "state": "OK"
@@ -126,13 +129,13 @@
       "criticality": "CORE",
       "evidence_class": "DIRECT",
       "freshness": {
-        "age_minutes": 661.5,
-        "score": 0.0,
-        "state": "STALE",
+        "age_minutes": 0.4,
+        "score": 0.9928,
+        "state": "FRESH",
         "ttl_minutes": 60
       },
       "module": "marine_ops",
-      "observed_at": "2026-12-29T12:53:16.804225+07:00",
+      "observed_at": "2026-12-30T08:44:36.595948+07:00",
       "paid": false,
       "source_id": "THANH_THOI_OPERATOR",
       "state": "OK"
@@ -143,13 +146,13 @@
       "evidence_class": "PROXY",
       "fixed_basket_compatible": false,
       "freshness": {
-        "age_minutes": 760.9,
-        "score": 0.3476,
-        "state": "STALE",
+        "age_minutes": 456.5,
+        "score": 0.5305,
+        "state": "FRESH",
         "ttl_minutes": 720
       },
       "module": "airfare",
-      "observed_at": "2026-12-29T11:13:53.092156+07:00",
+      "observed_at": "2026-12-30T01:08:33.937476+07:00",
       "paid": false,
       "source_coverage": 0.75,
       "source_id": "AIRFARE_PUBLIC_FALLBACK",
@@ -160,14 +163,14 @@
       "direct_market_coverage": 0.1667,
       "evidence_class": "PROXY",
       "freshness": {
-        "age_minutes": 763.4,
-        "score": 0.3464,
-        "state": "STALE",
+        "age_minutes": 469.5,
+        "score": 0.521,
+        "state": "FRESH",
         "ttl_minutes": 720
       },
       "market_coverage": 0.3333,
       "module": "forward_airlift",
-      "observed_at": "2026-12-29T11:11:22.341302+07:00",
+      "observed_at": "2026-12-30T00:55:33.620750+07:00",
       "paid": false,
       "score_gate_passed": false,
       "source_id": "FORWARD_AIRLIFT_EVIDENCE",
@@ -176,11 +179,7 @@
   ],
   "stale_sources": [
     "WEATHER_LAB_CANONICAL",
-    "SUN_AIRPORT_D0",
-    "MARINE_PERMIT_KGG",
-    "THANH_THOI_OPERATOR",
-    "AIRFARE_PUBLIC_FALLBACK",
-    "FORWARD_AIRLIFT_EVIDENCE"
+    "SUN_AIRPORT_D0"
   ],
   "unresolved_conflicts": []
 }
