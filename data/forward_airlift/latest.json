@@ -7,22 +7,7 @@
       "evidence_class": "DIRECT",
       "frequency_weekly": null,
       "market": "Vietnam",
-      "observed_at": "2027-01-01T00:51:19.894286+07:00",
-      "passenger_demand_inference_allowed": false,
-      "route": "SGN-PQC",
-      "service_type": "scheduled",
-      "signal": "FORWARD_BOOKABLE_OR_PUBLISHED",
-      "source": "https://www.vietnamairlines.com/en-vn/flights-from-ho-chi-minh-city-to-phu-quoc",
-      "source_id": "VNA_SGN_PQC_BOOKABLE",
-      "start_date": null
-    },
-    {
-      "airline": "Vietnam Airlines",
-      "end_date": null,
-      "evidence_class": "DIRECT",
-      "frequency_weekly": null,
-      "market": "Vietnam",
-      "observed_at": "2027-01-01T00:51:19.894286+07:00",
+      "observed_at": "2027-01-01T09:39:13.015455+07:00",
       "passenger_demand_inference_allowed": false,
       "route": "HAN-PQC",
       "service_type": "scheduled",
@@ -37,7 +22,7 @@
       "evidence_class": "PROXY",
       "frequency_weekly": null,
       "market": "SEA",
-      "observed_at": "2027-01-01T00:51:19.894286+07:00",
+      "observed_at": "2027-01-01T09:39:13.015455+07:00",
       "passenger_demand_inference_allowed": false,
       "route": "KUL-PQC",
       "service_type": "scheduled",
@@ -60,16 +45,15 @@
       "weekly_frequency": 0.0
     },
     "Vietnam": {
-      "direct_records": 2,
-      "route_count": 2,
+      "direct_records": 1,
+      "route_count": 1,
       "routes": [
-        "HAN-PQC",
-        "SGN-PQC"
+        "HAN-PQC"
       ],
       "weekly_frequency": 0.0
     }
   },
-  "observed_at_vn": "2027-01-01T00:51:19.894286+07:00",
+  "observed_at_vn": "2027-01-01T09:39:13.015455+07:00",
   "schema_version": "forward-airlift-evidence-1.1",
   "score_gate": {
     "minimum_direct_market_coverage": 0.5,
@@ -80,14 +64,14 @@
     {
       "evidence_class": "DIRECT",
       "final_url": "https://www.vietnamairlines.com/en-vn/flights-from-ho-chi-minh-city-to-phu-quoc",
-      "future_markers_passed": true,
+      "future_markers_passed": false,
       "http_status": 200,
       "market": "Vietnam",
       "required_markers_passed": true,
       "route": "SGN-PQC",
       "source_id": "VNA_SGN_PQC_BOOKABLE",
-      "state": "VERIFIED",
-      "text_length": 10846,
+      "state": "UNVERIFIED",
+      "text_length": 10848,
       "url": "https://www.vietnamairlines.com/en-vn/flights-from-ho-chi-minh-city-to-phu-quoc"
     },
     {
@@ -100,7 +84,7 @@
       "route": "HAN-PQC",
       "source_id": "VNA_HAN_PQC_BOOKABLE",
       "state": "VERIFIED",
-      "text_length": 8915,
+      "text_length": 8920,
       "url": "https://www.vietnamairlines.com/en-vn/flights-from-hanoi-to-phu-quoc"
     },
     {
@@ -135,7 +119,7 @@
       "route": "BKK-PQC",
       "source_id": "AIRASIA_MOVE_BKK_PQC_BOOKABLE",
       "state": "UNVERIFIED",
-      "text_length": 7136,
+      "text_length": 7072,
       "url": "https://www.airasia.com/flights/from-bangkok-bkk-to-phu-quoc-pqc/"
     },
     {
